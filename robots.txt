@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aubasedx.github.io/sitemap.xml
