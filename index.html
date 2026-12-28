@@ -501,6 +501,17 @@
       }
       .x-tab{font-size:.92rem;padding:0 6px;line-height:1.15}
       .x-fmt{display:inline-block;margin:4px auto 8px;padding:6px 14px;border-radius:999px;background:#fff;color:#7B1E3A;font-weight:700;font-size:.95rem;box-shadow:0 3px 0 #e3d3d9,0 6px 14px rgba(123,30,58,.15)}
+
+      .x-card--opts:hover{transform:none}
+      .x-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+      .x-opt{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;padding:6px 8px;border-radius:14px;text-decoration:none;font:var(--type-label);transition:transform 200ms var(--ease-out),box-shadow 200ms var(--ease-out)}
+      .x-opt__k{font-size:.82rem;font-weight:var(--weight-medium);white-space:nowrap}
+      .x-opt__p{font-size:1.02rem;font-weight:var(--weight-bold)}
+      .x-opt--pdf{background:var(--x-garnet);color:#fff;box-shadow:0 6px 14px -8px rgb(123 30 58 / .7)}
+      .x-opt--amz{background:#fff;color:var(--x-garnet);border:1.5px solid var(--x-pink)}
+      .x-opt--soon{background:#f5ecef;color:var(--x-muted);opacity:.75}
+      .x-opt:active{transform:scale(.97)}
+      @media (hover:hover){.x-opt--pdf:hover,.x-opt--amz:hover{transform:translateY(-2px)}}
     </style>
     <script>document.documentElement.classList.add("x-js");</script>
   </head>
@@ -520,14 +531,13 @@
             <span class="x-switch__thumb" aria-hidden="true"></span>
             <button class="x-tab" type="button" role="tab" id="tab-cozy" aria-controls="cozy" aria-selected="true" data-tab="cozy">Cozy Coloring</button>
             <button class="x-tab" type="button" role="tab" id="tab-printables" aria-controls="printables" aria-selected="false" tabindex="-1" data-tab="printables">AuBa Printables</button>
-            <button class="x-tab" type="button" role="tab" id="tab-amazon" aria-controls="amazon" aria-selected="false" tabindex="-1" data-tab="amazon">Printed Books</button>
           </div>
         </div>
 
         <section class="x-panel" id="cozy" role="tabpanel" aria-labelledby="tab-cozy">
           <div class="x-panel__intro">
             <h2>Cozy Coloring</h2>
-            <p class="x-fmt">📄 Instant PDF · download &amp; print at home</p>
+            <p class="x-fmt">📄 PDF: instant download, print at home · 📦 Paperback: shipped by Amazon</p>
             <p>Bold &amp; easy coloring for adults and seniors · <a href="https://www.instagram.com/cozy.c.oloringbooks" target="_blank" rel="noopener">@cozy.c.oloringbooks</a></p>
           </div>
           <ul class="x-list">
@@ -543,65 +553,65 @@
               </a>
             </li>
             <li class="x-reveal" id="cozy-home">
-              <a class="x-card" href="https://aubasedx.gumroad.com/l/jvsjdv" target="_blank" rel="noopener">
+              <div class="x-card x-card--opts">
                 <img class="x-card__cover" src="x-cozy-home.jpg" alt="Cozy Home Corners coloring book cover" width="112" height="112" />
                 <div class="x-card__body">
                   <h3>Cozy Home Corners</h3>
                   <p class="x-line">50 hygge home designs · printable PDF</p>
-                  <span class="x-card__foot"><span class="x-price">$4.99</span><span class="x-get"><span class="x-get__label">PDF</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                  <span class="x-opts"><a class="x-opt x-opt--pdf" href="https://aubasedx.gumroad.com/l/jvsjdv" target="_blank" rel="noopener"><span class="x-opt__k">📄 PDF</span><span class="x-opt__p">$4.99</span></a><span class="x-opt x-opt--soon"><span class="x-opt__k">📦 Paperback</span><span class="x-opt__p">Soon</span></span></span>
                 </div>
-              </a>
+              </div>
             </li>
             <li class="x-reveal" id="capybara">
-              <a class="x-card" href="https://aubasedx.gumroad.com/l/ycrfb" target="_blank" rel="noopener">
+              <div class="x-card x-card--opts">
                 <img class="x-card__cover" src="x-capybara.jpg" alt="Capybara Chill coloring book cover" width="112" height="112" />
                 <div class="x-card__body">
                   <h3>Capybara Chill</h3>
                   <p class="x-line">Cozy capybaras · square pages</p>
-                  <span class="x-card__foot"><span class="x-price">$4.99</span><span class="x-get"><span class="x-get__label">PDF</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                  <span class="x-opts"><a class="x-opt x-opt--pdf" href="https://aubasedx.gumroad.com/l/ycrfb" target="_blank" rel="noopener"><span class="x-opt__k">📄 PDF</span><span class="x-opt__p">$4.99</span></a><span class="x-opt x-opt--soon"><span class="x-opt__k">📦 Paperback</span><span class="x-opt__p">Soon</span></span></span>
                 </div>
-              </a>
+              </div>
             </li>
             <li class="x-reveal" id="cozy-memories">
-              <a class="x-card" href="https://aubasedx.gumroad.com/l/hfqvyy" target="_blank" rel="noopener">
+              <div class="x-card x-card--opts">
                 <img class="x-card__cover" src="x-cozy-memories.jpg" alt="Cozy Memories large print coloring book cover" width="112" height="143" loading="lazy" />
                 <div class="x-card__body">
                   <p class="x-eyebrow">Gift for grandparents</p>
                   <h3>Cozy Memories</h3>
                   <p class="x-line">Large print, nostalgic scenes for seniors</p>
-                  <span class="x-card__foot"><span class="x-price">$9.99</span><span class="x-get"><span class="x-get__label">PDF</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                  <span class="x-opts"><a class="x-opt x-opt--pdf" href="https://aubasedx.gumroad.com/l/hfqvyy" target="_blank" rel="noopener"><span class="x-opt__k">📄 PDF</span><span class="x-opt__p">$9.99</span></a><a class="x-opt x-opt--amz" href="https://www.amazon.com/dp/B0HXHBQ65H" target="_blank" rel="noopener"><span class="x-opt__k">📦 Paperback</span><span class="x-opt__p">$9.99</span></a></span>
                 </div>
-              </a>
+              </div>
             </li>
             <li class="x-reveal" id="cozy-winter">
-              <a class="x-card" href="https://aubasedx.gumroad.com/l/nnqtui" target="_blank" rel="noopener">
+              <div class="x-card x-card--opts">
                 <img class="x-card__cover" src="x-winter-cover.jpg" alt="Cozy Winter coloring book cover" width="112" height="145" loading="lazy" />
                 <div class="x-card__body">
                   <h3>Cozy Winter</h3>
                   <p class="x-line">30 hygge scenes: cocoa, cabins, sweaters</p>
-                  <span class="x-card__foot"><span class="x-price">$9.99</span><span class="x-get"><span class="x-get__label">PDF</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                  <span class="x-opts"><a class="x-opt x-opt--pdf" href="https://aubasedx.gumroad.com/l/nnqtui" target="_blank" rel="noopener"><span class="x-opt__k">📄 PDF</span><span class="x-opt__p">$9.99</span></a><a class="x-opt x-opt--amz" href="https://www.amazon.com/dp/B0HV3YS871" target="_blank" rel="noopener"><span class="x-opt__k">📦 Paperback</span><span class="x-opt__p">$9.99</span></a></span>
                 </div>
-              </a>
+              </div>
             </li>
             <li class="x-reveal" id="cozy-friends">
-              <a class="x-card" href="https://aubasedx.gumroad.com/l/svikoc" target="_blank" rel="noopener">
+              <div class="x-card x-card--opts">
                 <img class="x-card__cover" src="x-friends-cover.jpg" alt="Cozy Friends coloring book cover" width="112" height="148" loading="lazy" />
                 <div class="x-card__body">
                   <h3>Cozy Friends</h3>
                   <p class="x-line">32 cute animals in snug spaces · 8.5x11</p>
-                  <span class="x-card__foot"><span class="x-price">$9.99</span><span class="x-get"><span class="x-get__label">PDF</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                  <span class="x-opts"><a class="x-opt x-opt--pdf" href="https://aubasedx.gumroad.com/l/svikoc" target="_blank" rel="noopener"><span class="x-opt__k">📄 PDF</span><span class="x-opt__p">$9.99</span></a><a class="x-opt x-opt--amz" href="https://www.amazon.com/dp/B0HV7FK6VF" target="_blank" rel="noopener"><span class="x-opt__k">📦 Paperback</span><span class="x-opt__p">$9.99</span></a></span>
                 </div>
-              </a>
+              </div>
             </li>
             <li class="x-reveal" id="word-search">
-              <a class="x-card" href="https://aubasedx.gumroad.com/l/zzeeyv" target="_blank" rel="noopener">
+              <div class="x-card x-card--opts">
                 <img class="x-card__cover" src="x-word-search.jpg" alt="Large Print Word Search for Seniors book cover" width="112" height="145" loading="lazy" />
                 <div class="x-card__body">
                   <h3>Large Print Word Search for Seniors</h3>
                   <p class="x-line">144 pages of easy-to-read puzzles</p>
-                  <span class="x-card__foot"><span class="x-price">$10.99</span><span class="x-get"><span class="x-get__label">PDF</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                  <span class="x-opts"><a class="x-opt x-opt--pdf" href="https://aubasedx.gumroad.com/l/zzeeyv" target="_blank" rel="noopener"><span class="x-opt__k">📄 PDF</span><span class="x-opt__p">$10.99</span></a><a class="x-opt x-opt--amz" href="https://www.amazon.com/dp/B0HXL3V7RV" target="_blank" rel="noopener"><span class="x-opt__k">📦 Paperback</span><span class="x-opt__p">$10.99</span></a></span>
                 </div>
-              </a>
+              </div>
             </li>
             <li class="x-reveal" id="cozy-bundle">
               <a class="x-card x-card--bundle" href="https://aubasedx.gumroad.com/l/seupjk" target="_blank" rel="noopener">
@@ -695,56 +705,6 @@
             </li>
           </ul>
         </section>
-        <section class="x-panel" id="amazon" role="tabpanel" aria-labelledby="tab-amazon" hidden>
-          <div class="x-panel__intro">
-            <h2>Printed Books on Amazon</h2>
-            <p class="x-fmt">📦 Printed books · shipped to your door by Amazon</p>
-            <p>Real paperback books · <a href="https://www.amazon.com/s?k=Auba+Sed&amp;i=stripbooks" target="_blank" rel="noopener">See all books by Auba Sed</a></p>
-          </div>
-          <ul class="x-list">
-            <li class="x-reveal" id="amz-b0hxhbq65h">
-              <a class="x-card" href="https://www.amazon.com/dp/B0HXHBQ65H" target="_blank" rel="noopener">
-                <span class="x-ribbon">Gift for grandparents</span>
-                <img class="x-card__cover" src="x-cozy-memories.jpg" alt="Cozy Memories paperback cover" width="112" height="145" loading="lazy" />
-                <div class="x-card__body">
-                  <h3>Cozy Memories</h3>
-                  <p class="x-line">Large print coloring for seniors · paperback</p>
-                  <span class="x-card__foot"><span class="x-price">$9.99</span><span class="x-get"><span class="x-get__label">Amazon</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
-                </div>
-              </a>
-            </li>
-            <li class="x-reveal" id="amz-b0hxl3v7rv">
-              <a class="x-card" href="https://www.amazon.com/dp/B0HXL3V7RV" target="_blank" rel="noopener">
-                <img class="x-card__cover" src="x-word-search.jpg" alt="Large Print Word Search for Seniors paperback cover" width="112" height="145" loading="lazy" />
-                <div class="x-card__body">
-                  <h3>Large Print Word Search for Seniors</h3>
-                  <p class="x-line">100 easy-to-read puzzles · paperback</p>
-                  <span class="x-card__foot"><span class="x-price">$10.99</span><span class="x-get"><span class="x-get__label">Amazon</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
-                </div>
-              </a>
-            </li>
-            <li class="x-reveal" id="amz-b0hv3ys871">
-              <a class="x-card" href="https://www.amazon.com/dp/B0HV3YS871" target="_blank" rel="noopener">
-                <img class="x-card__cover" src="x-winter-cover.jpg" alt="Cozy Winter paperback cover" width="112" height="145" loading="lazy" />
-                <div class="x-card__body">
-                  <h3>Cozy Winter</h3>
-                  <p class="x-line">Bold &amp; easy hygge winter scenes · paperback</p>
-                  <span class="x-card__foot"><span class="x-price">$9.99</span><span class="x-get"><span class="x-get__label">Amazon</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
-                </div>
-              </a>
-            </li>
-            <li class="x-reveal" id="amz-b0hv7fk6vf">
-              <a class="x-card" href="https://www.amazon.com/dp/B0HV7FK6VF" target="_blank" rel="noopener">
-                <img class="x-card__cover" src="x-friends-cover.jpg" alt="Cozy Friends paperback cover" width="112" height="145" loading="lazy" />
-                <div class="x-card__body">
-                  <h3>Cozy Friends</h3>
-                  <p class="x-line">Cute animal pals · paperback</p>
-                  <span class="x-card__foot"><span class="x-price">$9.99</span><span class="x-get"><span class="x-get__label">Amazon</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
-                </div>
-              </a>
-            </li>
-          </ul>
-        </section>
 
         <footer class="x-foot">
           <p class="x-foot__trust">Instant PDF download · Secure checkout via Gumroad</p>
@@ -760,7 +720,7 @@
     </div>
     <script>
       (function () {
-        var names = ["cozy", "printables", "amazon"];
+        var names = ["cozy", "printables"];
         var sw = document.querySelector(".x-switch");
         var tabs = [].slice.call(document.querySelectorAll(".x-tab"));
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
