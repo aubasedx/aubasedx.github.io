@@ -133,7 +133,7 @@
       .x-switch {
         position: relative;
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr 1fr 1fr;
         padding: 5px;
         margin: 0 8px;
         border-radius: var(--r-pill);
@@ -499,16 +499,7 @@
         .x-card__cover { width: 92px; max-height: 124px; }
         .x-get__label { display: none; }
       }
-      .x-amz-wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:18px;margin:26px auto 4px;text-align:left}
-      .x-amz{display:flex;align-items:center;justify-content:flex-start;text-align:left;gap:14px;width:100%;max-width:440px;padding:20px 26px;
-        background:linear-gradient(180deg,#ffffff 0%,#f6f1f3 100%);color:#7B1E3A;text-decoration:none;
-        border-radius:20px;border:2px solid #ffffff;font-weight:800;font-size:1.3rem;letter-spacing:.01em;
-        box-shadow:0 8px 0 #c9aab5,0 14px 26px rgba(0,0,0,.35),inset 0 2px 0 #fff;
-        transform:translateY(0);transition:transform .12s ease,box-shadow .12s ease}
-      .x-amz:hover{transform:translateY(-2px);box-shadow:0 10px 0 #d9c7ce,0 18px 30px rgba(123,30,58,.32),inset 0 2px 0 #fff}
-      .x-amz:active{transform:translateY(7px);box-shadow:0 1px 0 #d9c7ce,0 4px 10px rgba(123,30,58,.25),inset 0 2px 0 #fff}
-      .x-amz svg{width:34px;height:34px;flex:none}
-      .x-amz small{display:block;font-weight:600;font-size:.8rem;color:#C2185B;margin-top:2px}
+      .x-tab{font-size:.92rem;padding:0 6px;line-height:1.15}
     </style>
     <script>document.documentElement.classList.add("x-js");</script>
   </head>
@@ -520,20 +511,6 @@
           <h1>AuBa <em>digital</em></h1>
           <div class="x-rule" aria-hidden="true"></div>
           <p class="x-tag">Printable coloring books &amp; Islamic kids activities</p>
-          <div class="x-amz-wrap">
-            <a class="x-amz" href="https://www.amazon.com/s?i=stripbooks&amp;rh=p_27%3AAuba%2BSed" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2"/><path d="M8 7h7"/></svg>
-              <span>Our Books on Amazon<small>Paperback coloring &amp; puzzle books</small></span>
-            </a>
-            <a class="x-amz" href="#cozy">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 14.5 3 21"/><path d="M18 3l3 3-9 9-3-3z"/></svg>
-              <span>Cozy Coloring Printables<small>Instant PDF coloring pages</small></span>
-            </a>
-            <a class="x-amz" href="#printables">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-              <span>Islamic Kids Printables<small>Salah, Ramadan &amp; Prophets activities</small></span>
-            </a>
-          </div>
         </header>
 
 
@@ -542,6 +519,7 @@
             <span class="x-switch__thumb" aria-hidden="true"></span>
             <button class="x-tab" type="button" role="tab" id="tab-cozy" aria-controls="cozy" aria-selected="true" data-tab="cozy">Cozy Coloring</button>
             <button class="x-tab" type="button" role="tab" id="tab-printables" aria-controls="printables" aria-selected="false" tabindex="-1" data-tab="printables">AuBa Printables</button>
+            <button class="x-tab" type="button" role="tab" id="tab-amazon" aria-controls="amazon" aria-selected="false" tabindex="-1" data-tab="amazon">Amazon Books</button>
           </div>
         </div>
 
@@ -714,6 +692,55 @@
             </li>
           </ul>
         </section>
+        <section class="x-panel" id="amazon" role="tabpanel" aria-labelledby="tab-amazon" hidden>
+          <div class="x-panel__intro">
+            <h2>Amazon Books</h2>
+            <p>Printed paperbacks shipped by Amazon · <a href="https://www.amazon.com/s?i=stripbooks&amp;rh=p_27%3AAuba%2BSed" target="_blank" rel="noopener">See all books by Auba Sed</a></p>
+          </div>
+          <ul class="x-list">
+            <li class="x-reveal" id="amz-b0hxhbq65h">
+              <a class="x-card" href="https://www.amazon.com/dp/B0HXHBQ65H" target="_blank" rel="noopener">
+                <span class="x-ribbon">Gift for grandparents</span>
+                <img class="x-card__cover" src="x-cozy-memories.jpg" alt="Cozy Memories paperback cover" width="112" height="145" loading="lazy" />
+                <div class="x-card__body">
+                  <h3>Cozy Memories</h3>
+                  <p class="x-line">Large print coloring for seniors · paperback</p>
+                  <span class="x-card__foot"><span class="x-price">$9.99</span><span class="x-get"><span class="x-get__label">Amazon</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                </div>
+              </a>
+            </li>
+            <li class="x-reveal" id="amz-b0hxl3v7rv">
+              <a class="x-card" href="https://www.amazon.com/dp/B0HXL3V7RV" target="_blank" rel="noopener">
+                <img class="x-card__cover" src="x-word-search.jpg" alt="Large Print Word Search for Seniors paperback cover" width="112" height="145" loading="lazy" />
+                <div class="x-card__body">
+                  <h3>Large Print Word Search for Seniors</h3>
+                  <p class="x-line">100 easy-to-read puzzles · paperback</p>
+                  <span class="x-card__foot"><span class="x-price">$10.99</span><span class="x-get"><span class="x-get__label">Amazon</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                </div>
+              </a>
+            </li>
+            <li class="x-reveal" id="amz-b0hv3ys871">
+              <a class="x-card" href="https://www.amazon.com/dp/B0HV3YS871" target="_blank" rel="noopener">
+                <img class="x-card__cover" src="x-winter-cover.jpg" alt="Cozy Winter paperback cover" width="112" height="145" loading="lazy" />
+                <div class="x-card__body">
+                  <h3>Cozy Winter</h3>
+                  <p class="x-line">Bold &amp; easy hygge winter scenes · paperback</p>
+                  <span class="x-card__foot"><span class="x-price">$9.99</span><span class="x-get"><span class="x-get__label">Amazon</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                </div>
+              </a>
+            </li>
+            <li class="x-reveal" id="amz-b0hv7fk6vf">
+              <a class="x-card" href="https://www.amazon.com/dp/B0HV7FK6VF" target="_blank" rel="noopener">
+                <img class="x-card__cover" src="x-friends-cover.jpg" alt="Cozy Friends paperback cover" width="112" height="145" loading="lazy" />
+                <div class="x-card__body">
+                  <h3>Cozy Friends</h3>
+                  <p class="x-line">Cute animal pals · paperback</p>
+                  <span class="x-card__foot"><span class="x-price">$9.99</span><span class="x-get"><span class="x-get__label">Amazon</span><span class="x-get__arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></span>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </section>
 
         <footer class="x-foot">
           <p class="x-foot__trust">Instant PDF download · Secure checkout via Gumroad</p>
@@ -729,7 +756,7 @@
     </div>
     <script>
       (function () {
-        var names = ["cozy", "printables"];
+        var names = ["cozy", "printables", "amazon"];
         var sw = document.querySelector(".x-switch");
         var tabs = [].slice.call(document.querySelectorAll(".x-tab"));
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
